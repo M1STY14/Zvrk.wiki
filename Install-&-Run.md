@@ -25,6 +25,8 @@ docker compose run --rm composer install
 ./vendor/bin/sail npm install
 ```
 
+If Sail says that Docker isn't running check that it is running as the same user as Sail.
+
 ## Running the App
 
 ```bash
