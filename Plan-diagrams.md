@@ -9,7 +9,7 @@
 * C - Broadcast events
 * D - Game Session Controller
 * E - Front Page
-* F - chat
+* F - Chat
 * G - Tic-tac-toe
 * H - Player stats model
 * I - Player profile page
