@@ -2,7 +2,7 @@
 <img width="510" height="670" alt="image" src="https://github.com/user-attachments/assets/d75c332f-0769-4bda-abd7-14ecf78d1ad8" />
 
 # PERT
-<img width="900" height="480" alt="image" src="https://github.com/user-attachments/assets/c42306bd-01cd-4e25-a9c1-df5082ac5055" />
+<img width="915" height="495" alt="image" src="https://github.com/user-attachments/assets/925211aa-b535-49e4-9127-e410c7f4f7ad" />
 
 * A - Database schema & models
 * B - Core game engine abstraction
